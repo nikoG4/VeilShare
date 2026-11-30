@@ -19,6 +19,8 @@
         android:icon="@drawable/ic_app"
         android:roundIcon="@drawable/ic_app"
         android:allowBackup="false"
+        android:hasFragileUserData="true"
+        tools:targetApi="q"
         android:fullBackupContent="@xml/backup_rules"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:usesCleartextTraffic="false">
